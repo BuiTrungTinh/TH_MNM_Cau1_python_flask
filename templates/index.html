@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 1 - Python Flask CI/CD</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            color: #1f2937;
+        }
+        .card {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 36px;
+            max-width: 560px;
+            width: 100%;
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+        }
+        .badge {
+            display: inline-block;
+            background: #dbeafe;
+            color: #1d4ed8;
+            font-weight: 600;
+            font-size: 13px;
+            padding: 6px 12px;
+            border-radius: 999px;
+            margin-bottom: 16px;
+        }
+        h1 { font-size: 26px; margin-bottom: 10px; color: #111827; }
+        p.subtitle { color: #4b5563; margin-bottom: 24px; line-height: 1.5; }
+        .info-list { list-style: none; border-top: 1px solid #e5e7eb; }
+        .info-list li {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid #e5e7eb;
+            font-size: 15px;
+        }
+        .label { color: #6b7280; font-weight: 500; }
+        .value { color: #111827; font-weight: 600; }
+        .status {
+            margin-top: 24px;
+            padding: 12px 16px;
+            background: #ecfdf5;
+            border: 1px solid #a7f3d0;
+            color: #065f46;
+            border-radius: 10px;
+            font-size: 14px;
+            text-align: center;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <span class="badge">Đề 02 - Phát triển Phần mềm Nguồn mở</span>
+        <h1>Câu 1: Python Flask CI/CD</h1>
+        <p class="subtitle">
+            Ứng dụng mẫu viết bằng Python Flask, tự động kiểm thử và deploy lên Render khi push code lên nhánh <code>main</code> trên GitHub.
+        </p>
+        <ul class="info-list">
+            <li><span class="label">Sinh viên</span><span class="value">{{ student.name }}</span></li>
+            <li><span class="label">MSSV</span><span class="value">{{ student.mssv }}</span></li>
+            <li><span class="label">Ca học</span><span class="value">{{ student.shift }}</span></li>
+            <li><span class="label">Framework</span><span class="value">{{ student.framework }}</span></li>
+            <li><span class="label">Hosting</span><span class="value">{{ student.deploy_target }}</span></li>
+        </ul>
+        <div class="status">Trạng thái: Ứng dụng đang hoạt động bình thường!</div>
+    </div>
+</body>
+</html>
